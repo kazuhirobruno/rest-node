@@ -19,6 +19,8 @@
   "homepage": "https://github.com/kazuhirobruno/rest-node#readme",
   "dependencies": {
     "fastify": "^5.6.1",
+    "knex": "^2.4.2",
+    "sqlite3": "^5.1.7",
     "typescript": "^5.9.3"
   },
   "devDependencies": {
